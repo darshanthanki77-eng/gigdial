@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import logoImg from './assets/logo.png'
 import heroImg from './assets/hero.png'
 import proModelImg from './assets/pro-model-transparent.png'
 import rocketIcon from './assets/rocket-transparent.png'
@@ -42,7 +43,7 @@ function App() {
             {/* Left Column - Content */}
             <div className="hero-left">
               <h1 className="hero-title">
-                Find Trusted <br />
+                Find <span className="green-highlight">Trusted</span> <br />
                 <span className="blue-highlight">Local Professionals</span> <br />
                 Near You
               </h1>
@@ -158,7 +159,7 @@ function App() {
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="stat-svg">
                   <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
                   <circle cx="9" cy="7" r="4.5"></circle>
-                  <path d="m17 10 2 2 4-4" stroke="#FF7A00" strokeWidth="3"></path>
+                  <path d="m17 10 2 2 4-4" stroke="#98FF18" strokeWidth="3"></path>
                 </svg>
               </div>
               <div className="stat-details">
@@ -222,7 +223,7 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <polygon points="36,6 18,34 30,34 26,58 46,28 32,28" stroke="#0F2C59" strokeWidth="3.5" strokeLinejoin="round" fill="#FFC72C" />
+                    <polygon points="36,6 18,34 30,34 26,58 46,28 32,28" stroke="#0033DB" strokeWidth="3.5" strokeLinejoin="round" fill="#FFC72C" />
                   </svg>
                 </div>
                 <span className="service-label">Electrician</span>
@@ -232,10 +233,10 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <path d="M12 40h40v10H12z" stroke="#0F2C59" strokeWidth="3.5" strokeLinejoin="round" fill="#D97706" />
-                    <path d="M16 40c0-6 4-10 8-10h4c1 0 2 1 2 2v8" stroke="#0F2C59" strokeWidth="3.5" strokeLinejoin="round" fill="#B45309" />
-                    <path d="M34 26l8 14M38 26l8 14" stroke="#0F2C59" strokeWidth="3" fill="none" />
-                    <path d="M32 40l-6-10h8l2 10" stroke="#0F2C59" strokeWidth="3.5" strokeLinejoin="round" fill="#cbd5e1" />
+                    <path d="M12 40h40v10H12z" stroke="#0033DB" strokeWidth="3.5" strokeLinejoin="round" fill="#D97706" />
+                    <path d="M16 40c0-6 4-10 8-10h4c1 0 2 1 2 2v8" stroke="#0033DB" strokeWidth="3.5" strokeLinejoin="round" fill="#B45309" />
+                    <path d="M34 26l8 14M38 26l8 14" stroke="#0033DB" strokeWidth="3" fill="none" />
+                    <path d="M32 40l-6-10h8l2 10" stroke="#0033DB" strokeWidth="3.5" strokeLinejoin="round" fill="#cbd5e1" />
                   </svg>
                 </div>
                 <span className="service-label">Carpenter</span>
@@ -253,9 +254,9 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <rect x="10" y="16" width="44" height="20" rx="3" stroke="#0F2C59" strokeWidth="3.5" fill="#F8FAFC" />
+                    <rect x="10" y="16" width="44" height="20" rx="3" stroke="#0033DB" strokeWidth="3.5" fill="#F8FAFC" />
                     <rect x="42" y="22" width="6" height="4" rx="1" fill="#3B82F6" />
-                    <path d="M10 32h44" stroke="#0F2C59" strokeWidth="3.5" />
+                    <path d="M10 32h44" stroke="#0033DB" strokeWidth="3.5" />
                     <path d="M18 42c0 4-3 6-3 6M28 42c0 5-4 7-4 7M38 42c0 5-4 7-4 7M48 42c0 4-3 6-3 6" stroke="#60A5FA" strokeWidth="2.5" strokeLinecap="round" />
                   </svg>
                 </div>
@@ -266,9 +267,9 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <line x1="48" y1="12" x2="28" y2="34" stroke="#0F2C59" strokeWidth="4" strokeLinecap="round" />
-                    <path d="M25 31l6 6-4 4-6-6z" stroke="#0F2C59" strokeWidth="3.5" fill="#0F2C59" />
-                    <path d="M23 37l-8 11a3 3 0 0 0 4 4l12-8z" stroke="#0F2C59" strokeWidth="3.5" strokeLinejoin="round" fill="#FBBF24" />
+                    <line x1="48" y1="12" x2="28" y2="34" stroke="#0033DB" strokeWidth="4" strokeLinecap="round" />
+                    <path d="M25 31l6 6-4 4-6-6z" stroke="#0033DB" strokeWidth="3.5" fill="#0033DB" />
+                    <path d="M23 37l-8 11a3 3 0 0 0 4 4l12-8z" stroke="#0033DB" strokeWidth="3.5" strokeLinejoin="round" fill="#FBBF24" />
                   </svg>
                 </div>
                 <span className="service-label">Cleaner</span>
@@ -278,11 +279,11 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <rect x="10" y="16" width="32" height="24" rx="2" stroke="#0F2C59" strokeWidth="3.5" fill="#3B82F6" />
-                    <path d="M42 24h6c2 0 4 2 4 4v12H42V24z" stroke="#0F2C59" strokeWidth="3.5" strokeLinejoin="round" fill="#F8FAFC" />
-                    <rect x="44" y="27" width="5" height="5" rx="1" fill="#0F2C59" />
-                    <circle cx="20" cy="46" r="6" stroke="#0F2C59" strokeWidth="3.5" fill="#0F2C59" />
-                    <circle cx="40" cy="46" r="6" stroke="#0F2C59" strokeWidth="3.5" fill="#0F2C59" />
+                    <rect x="10" y="16" width="32" height="24" rx="2" stroke="#0033DB" strokeWidth="3.5" fill="#3B82F6" />
+                    <path d="M42 24h6c2 0 4 2 4 4v12H42V24z" stroke="#0033DB" strokeWidth="3.5" strokeLinejoin="round" fill="#F8FAFC" />
+                    <rect x="44" y="27" width="5" height="5" rx="1" fill="#0033DB" />
+                    <circle cx="20" cy="46" r="6" stroke="#0033DB" strokeWidth="3.5" fill="#0033DB" />
+                    <circle cx="40" cy="46" r="6" stroke="#0033DB" strokeWidth="3.5" fill="#0033DB" />
                     <path d="M4 22h3M2 28h5M5 34h2" stroke="#60A5FA" strokeWidth="2.5" strokeLinecap="round" />
                   </svg>
                 </div>
@@ -293,14 +294,14 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <rect x="12" y="18" width="40" height="28" rx="2" stroke="#0F2C59" strokeWidth="3.5" fill="#FB923C" />
-                    <line x1="12" y1="27" x2="52" y2="27" stroke="#0F2C59" strokeWidth="2.5" />
-                    <line x1="12" y1="37" x2="52" y2="37" stroke="#0F2C59" strokeWidth="2.5" />
-                    <line x1="25" y1="18" x2="25" y2="27" stroke="#0F2C59" strokeWidth="2.5" />
-                    <line x1="39" y1="18" x2="39" y2="27" stroke="#0F2C59" strokeWidth="2.5" />
-                    <line x1="32" y1="27" x2="32" y2="37" stroke="#0F2C59" strokeWidth="2.5" />
-                    <line x1="20" y1="37" x2="20" y2="46" stroke="#0F2C59" strokeWidth="2.5" />
-                    <line x1="44" y1="37" x2="44" y2="46" stroke="#0F2C59" strokeWidth="2.5" />
+                    <rect x="12" y="18" width="40" height="28" rx="2" stroke="#0033DB" strokeWidth="3.5" fill="#FB923C" />
+                    <line x1="12" y1="27" x2="52" y2="27" stroke="#0033DB" strokeWidth="2.5" />
+                    <line x1="12" y1="37" x2="52" y2="37" stroke="#0033DB" strokeWidth="2.5" />
+                    <line x1="25" y1="18" x2="25" y2="27" stroke="#0033DB" strokeWidth="2.5" />
+                    <line x1="39" y1="18" x2="39" y2="27" stroke="#0033DB" strokeWidth="2.5" />
+                    <line x1="32" y1="27" x2="32" y2="37" stroke="#0033DB" strokeWidth="2.5" />
+                    <line x1="20" y1="37" x2="20" y2="46" stroke="#0033DB" strokeWidth="2.5" />
+                    <line x1="44" y1="37" x2="44" y2="46" stroke="#0033DB" strokeWidth="2.5" />
                   </svg>
                 </div>
                 <span className="service-label">Mason</span>
@@ -310,10 +311,10 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <rect x="10" y="14" width="44" height="28" rx="3" stroke="#0F2C59" strokeWidth="3.5" fill="#3B82F6" />
+                    <rect x="10" y="14" width="44" height="28" rx="3" stroke="#0033DB" strokeWidth="3.5" fill="#3B82F6" />
                     <path d="M18 24l-4 4 4 4M26 24l4 4-4 4M21 34l3-12" stroke="#ffffff" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-                    <path d="M28 42h8v6h-8z" stroke="#0F2C59" strokeWidth="3.5" fill="#0F2C59" />
-                    <path d="M22 48h20" stroke="#0F2C59" strokeWidth="3.5" strokeLinecap="round" />
+                    <path d="M28 42h8v6h-8z" stroke="#0033DB" strokeWidth="3.5" fill="#0033DB" />
+                    <path d="M22 48h20" stroke="#0033DB" strokeWidth="3.5" strokeLinecap="round" />
                   </svg>
                 </div>
                 <span className="service-label">IT Services</span>
@@ -323,10 +324,10 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <path d="M12 24h6l4-5h16l4 5h6c2.2 0 4 1.8 4 4v20c0 2.2-1.8 4-4 4H12c-2.2 0-4-1.8-4-4V28c0-2.2 1.8-4 4-4z" stroke="#0F2C59" strokeWidth="3.5" strokeLinejoin="round" fill="#F8FAFC" />
-                    <circle cx="32" cy="37" r="11" stroke="#0F2C59" strokeWidth="3.5" fill="#3B82F6" />
-                    <circle cx="32" cy="37" r="5" fill="#0F2C59" />
-                    <circle cx="48" cy="28" r="2" fill="#FF7A00" />
+                    <path d="M12 24h6l4-5h16l4 5h6c2.2 0 4 1.8 4 4v20c0 2.2-1.8 4-4 4H12c-2.2 0-4-1.8-4-4V28c0-2.2 1.8-4 4-4z" stroke="#0033DB" strokeWidth="3.5" strokeLinejoin="round" fill="#F8FAFC" />
+                    <circle cx="32" cy="37" r="11" stroke="#0033DB" strokeWidth="3.5" fill="#3B82F6" />
+                    <circle cx="32" cy="37" r="5" fill="#0033DB" />
+                    <circle cx="48" cy="28" r="2" fill="#98FF18" />
                   </svg>
                 </div>
                 <span className="service-label">Photographer</span>
@@ -336,10 +337,10 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <rect x="25" y="12" width="14" height="18" rx="7" stroke="#0F2C59" strokeWidth="3.5" fill="#64748B" />
-                    <line x1="25" y1="21" x2="39" y2="21" stroke="#0F2C59" strokeWidth="2.5" />
-                    <path d="M29 30v14c0 1.5 1 2 3 2s3-.5 3-2V30h-6z" stroke="#0F2C59" strokeWidth="3.5" fill="#0F2C59" />
-                    <path d="M32 46c0 4-4 6-4 6" stroke="#0F2C59" strokeWidth="2.5" strokeLinecap="round" />
+                    <rect x="25" y="12" width="14" height="18" rx="7" stroke="#0033DB" strokeWidth="3.5" fill="#64748B" />
+                    <line x1="25" y1="21" x2="39" y2="21" stroke="#0033DB" strokeWidth="2.5" />
+                    <path d="M29 30v14c0 1.5 1 2 3 2s3-.5 3-2V30h-6z" stroke="#0033DB" strokeWidth="3.5" fill="#0033DB" />
+                    <path d="M32 46c0 4-4 6-4 6" stroke="#0033DB" strokeWidth="2.5" strokeLinecap="round" />
                   </svg>
                 </div>
                 <span className="service-label">Event Services</span>
@@ -349,12 +350,12 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <rect x="22" y="12" width="26" height="34" rx="2" stroke="#0F2C59" strokeWidth="3.5" fill="#EFF6FF" />
-                    <rect x="16" y="18" width="26" height="34" rx="2" stroke="#0F2C59" strokeWidth="3.5" fill="#FFFFFF" />
-                    <line x1="22" y1="26" x2="36" y2="26" stroke="#0F2C59" strokeWidth="2.5" strokeLinecap="round" />
-                    <line x1="22" y1="32" x2="36" y2="32" stroke="#0F2C59" strokeWidth="2.5" strokeLinecap="round" />
-                    <line x1="22" y1="38" x2="30" y2="38" stroke="#0F2C59" strokeWidth="2.5" strokeLinecap="round" />
-                    <circle cx="36" cy="38" r="3" fill="#0F5FC2" />
+                    <rect x="22" y="12" width="26" height="34" rx="2" stroke="#0033DB" strokeWidth="3.5" fill="#EFF6FF" />
+                    <rect x="16" y="18" width="26" height="34" rx="2" stroke="#0033DB" strokeWidth="3.5" fill="#FFFFFF" />
+                    <line x1="22" y1="26" x2="36" y2="26" stroke="#0033DB" strokeWidth="2.5" strokeLinecap="round" />
+                    <line x1="22" y1="32" x2="36" y2="32" stroke="#0033DB" strokeWidth="2.5" strokeLinecap="round" />
+                    <line x1="22" y1="38" x2="30" y2="38" stroke="#0033DB" strokeWidth="2.5" strokeLinecap="round" />
+                    <circle cx="36" cy="38" r="3" fill="#0033DB" />
                   </svg>
                 </div>
                 <span className="service-label">Tutor</span>
@@ -364,11 +365,11 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <path d="M18 46l26-26M38 16l10 10" stroke="#0F2C59" strokeWidth="3.5" strokeLinecap="round" />
-                    <path d="M14 50l6-6-4-4-6 6c-1.5 1.5-1.5 4 0 5.5s4 1.5 5.5 0z" stroke="#0F2C59" strokeWidth="3.5" fill="#FF7A00" />
-                    <path d="M44 44L20 20" stroke="#0F2C59" strokeWidth="4" strokeLinecap="round" />
-                    <path d="M44 44c2 2 5.5 1.5 7-0.5s1.5-5.5-0.5-7l-4-4-6.5 6.5z" stroke="#0F2C59" strokeWidth="3.5" fill="#cbd5e1" />
-                    <path d="M22 22l-6-6c-2.5-2.5-2.5-6.5 0-9s6.5-2.5 9 0l6 6" stroke="#0F2C59" strokeWidth="3.5" fill="none" strokeLinecap="round" />
+                    <path d="M18 46l26-26M38 16l10 10" stroke="#0033DB" strokeWidth="3.5" strokeLinecap="round" />
+                    <path d="M14 50l6-6-4-4-6 6c-1.5 1.5-1.5 4 0 5.5s4 1.5 5.5 0z" stroke="#0033DB" strokeWidth="3.5" fill="#98FF18" />
+                    <path d="M44 44L20 20" stroke="#0033DB" strokeWidth="4" strokeLinecap="round" />
+                    <path d="M44 44c2 2 5.5 1.5 7-0.5s1.5-5.5-0.5-7l-4-4-6.5 6.5z" stroke="#0033DB" strokeWidth="3.5" fill="#cbd5e1" />
+                    <path d="M22 22l-6-6c-2.5-2.5-2.5-6.5 0-9s6.5-2.5 9 0l6 6" stroke="#0033DB" strokeWidth="3.5" fill="none" strokeLinecap="round" />
                   </svg>
                 </div>
                 <span className="service-label">Appliance Repair</span>
@@ -378,10 +379,10 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <rect x="25" y="20" width="14" height="24" rx="7" stroke="#0F2C59" strokeWidth="3.5" fill="#64748B" />
-                    <circle cx="32" cy="16" r="4" stroke="#0F2C59" strokeWidth="3.5" fill="#0F2C59" />
-                    <path d="M18 22h8M18 32h8M18 42h8M46 22h-8M46 32h-8M46 42h-8" stroke="#0F2C59" strokeWidth="3.5" strokeLinecap="round" />
-                    <path d="M28 12c-2-4-6-4-6-4M36 12c2-4 6-4 6-4" stroke="#0F2C59" strokeWidth="2.5" strokeLinecap="round" />
+                    <rect x="25" y="20" width="14" height="24" rx="7" stroke="#0033DB" strokeWidth="3.5" fill="#64748B" />
+                    <circle cx="32" cy="16" r="4" stroke="#0033DB" strokeWidth="3.5" fill="#0033DB" />
+                    <path d="M18 22h8M18 32h8M18 42h8M46 22h-8M46 32h-8M46 42h-8" stroke="#0033DB" strokeWidth="3.5" strokeLinecap="round" />
+                    <path d="M28 12c-2-4-6-4-6-4M36 12c2-4 6-4 6-4" stroke="#0033DB" strokeWidth="2.5" strokeLinecap="round" />
                   </svg>
                 </div>
                 <span className="service-label">Pest Control</span>
@@ -391,10 +392,10 @@ function App() {
               <div className="service-card">
                 <div className="service-icon-wrapper">
                   <svg viewBox="0 0 64 64" className="service-icon-svg">
-                    <path d="M18 36V20c0-3.3 2.7-6 6-6h16c3.3 0 6 2.7 6 6v16" stroke="#0F2C59" strokeWidth="3.5" strokeLinejoin="round" fill="#EFF6FF" />
-                    <rect x="14" y="32" width="36" height="12" rx="3" stroke="#0F2C59" strokeWidth="3.5" fill="#3B82F6" />
-                    <path d="M14 30h-4c-1.1 0-2 .9-2 2v6c0 1.1.9 2 2 2h4M50 30h4c1.1 0 2 .9 2 2v6c0 1.1-.9 2-2 2h-4" stroke="#0F2C59" strokeWidth="3.5" strokeLinejoin="round" fill="#FFFFFF" />
-                    <path d="M18 44l-2 6M46 44l2 6" stroke="#0F2C59" strokeWidth="3.5" strokeLinecap="round" />
+                    <path d="M18 36V20c0-3.3 2.7-6 6-6h16c3.3 0 6 2.7 6 6v16" stroke="#0033DB" strokeWidth="3.5" strokeLinejoin="round" fill="#EFF6FF" />
+                    <rect x="14" y="32" width="36" height="12" rx="3" stroke="#0033DB" strokeWidth="3.5" fill="#3B82F6" />
+                    <path d="M14 30h-4c-1.1 0-2 .9-2 2v6c0 1.1.9 2 2 2h4M50 30h4c1.1 0 2 .9 2 2v6c0 1.1-.9 2-2 2h-4" stroke="#0033DB" strokeWidth="3.5" strokeLinejoin="round" fill="#FFFFFF" />
+                    <path d="M18 44l-2 6M46 44l2 6" stroke="#0033DB" strokeWidth="3.5" strokeLinecap="round" />
                   </svg>
                 </div>
                 <span className="service-label">Interior Design</span>
@@ -878,10 +879,7 @@ function App() {
             {/* Column 1: Brand & Socials */}
             <div className="footer-col brand-col">
               <div className="footer-logo">
-                <svg className="footer-logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="#FFFFFF"/>
-                </svg>
-                <span className="logo-text">Gig<span className="logo-text-dial">Dial</span></span>
+                <img src={logoImg} alt="GigDial Logo" className="footer-logo-img" />
               </div>
               <p className="footer-desc">Connecting Local Skills with Local Needs.</p>
               <div className="social-links">

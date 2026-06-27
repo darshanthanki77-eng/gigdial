@@ -37,14 +37,18 @@
   font-family: 'Outfit', sans-serif;
   font-size: 56px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   line-height: 1.12;
   letter-spacing: -1.5px;
   margin: 0 0 18px 0;
 }
 
 .blue-highlight {
-  color: #0F5FC2;
+  color: #0033DB;
+}
+
+.green-highlight {
+  color: #93FE29;
 }
 
 .hero-features {
@@ -75,7 +79,7 @@
   border: 1.5px solid #e2e8f0;
   border-radius: 12px;
   padding: 6px;
-  box-shadow: 0 4px 25px rgba(15, 44, 89, 0.04);
+  box-shadow: 0 4px 25px rgba(0, 51, 219, 0.04);
   max-width: 520px;
   width: 100%;
   margin-bottom: 40px;
@@ -113,7 +117,7 @@
 }
 
 .search-button {
-  background-color: #FF7A00;
+  background-color: #98FF18;
   color: #ffffff;
   border: none;
   border-radius: 8px;
@@ -127,9 +131,9 @@
 }
 
 .search-button:hover {
-  background-color: #e06c00;
+  background-color: #8be815;
   transform: translateY(-0.5px);
-  box-shadow: 0 4px 12px rgba(255, 122, 0, 0.2);
+  box-shadow: 0 4px 12px rgba(152, 255, 24, 0.2);
 }
 
 /* Dual CTA Cards */
@@ -156,23 +160,23 @@
 }
 
 .cta-card-orange {
-  background-color: #FF7A00;
-  box-shadow: 0 10px 20px rgba(255, 122, 0, 0.15);
+  background-color: #98FF18;
+  box-shadow: 0 10px 20px rgba(152, 255, 24, 0.15);
 }
 
 .cta-card-orange:hover {
-  background-color: #e06c00;
-  box-shadow: 0 14px 28px rgba(255, 122, 0, 0.25);
+  background-color: #8be815;
+  box-shadow: 0 14px 28px rgba(152, 255, 24, 0.25);
 }
 
 .cta-card-blue {
-  background-color: #0F2C59;
-  box-shadow: 0 10px 20px rgba(15, 44, 89, 0.15);
+  background-color: #0033DB;
+  box-shadow: 0 10px 20px rgba(0, 51, 219, 0.15);
 }
 
 .cta-card-blue:hover {
   background-color: #173d75;
-  box-shadow: 0 14px 28px rgba(15, 44, 89, 0.25);
+  box-shadow: 0 14px 28px rgba(0, 51, 219, 0.25);
 }
 
 .cta-card-content {
@@ -244,14 +248,14 @@
   display: flex;
   align-items: center;
   gap: 14px;
-  box-shadow: 0 10px 30px rgba(15, 44, 89, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 51, 219, 0.1);
   z-index: 3;
   animation: floatBadge 3.5s ease-in-out infinite;
 }
 
 .badge-icon-bg {
   background-color: #eff6ff;
-  color: #0F5FC2;
+  color: #0033DB;
   width: 42px;
   height: 42px;
   border-radius: 50%;
@@ -302,7 +306,7 @@
   border: 1.5px solid #f1f5f9;
   border-radius: 16px;
   padding: 24px 32px;
-  box-shadow: 0 10px 40px rgba(15, 44, 89, 0.02);
+  box-shadow: 0 10px 40px rgba(0, 51, 219, 0.02);
   max-width: 1126px;
   width: 100%;
   margin: 0 auto;
@@ -319,7 +323,7 @@
 
 .stat-icon-wrapper {
   background-color: #f8fafc;
-  color: #0F5FC2;
+  color: #0033DB;
   width: 48px;
   height: 48px;
   border-radius: 50%;
@@ -487,18 +491,18 @@
   font-family: 'Outfit', sans-serif;
   font-size: 32px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   margin-bottom: 20px;
   text-align: center;
   letter-spacing: -0.5px;
 }
 
 .services-brand-gig {
-  color: #0F2C59;
+  color: #0033DB;
 }
 
 .services-brand-dial {
-  color: #FF7A00;
+  color: #98FF18;
 }
 
 .services-grid {
@@ -530,7 +534,7 @@
 .service-card:hover {
   transform: translateY(-4px);
   border-color: #e2e8f0;
-  box-shadow: 0 10px 20px -3px rgba(15, 44, 89, 0.06), 0 4px 12px -2px rgba(15, 44, 89, 0.03);
+  box-shadow: 0 10px 20px -3px rgba(0, 51, 219, 0.06), 0 4px 12px -2px rgba(0, 51, 219, 0.03);
 }
 
 .service-icon-wrapper {
@@ -576,7 +580,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 18px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   line-height: 1.1;
 }
 
@@ -643,18 +647,18 @@
   font-family: 'Outfit', sans-serif;
   font-size: 28px;
   font-weight: 800;
-  color: #0F2C59;
+  color: #0033DB;
   margin-bottom: 24px;
   text-align: center;
   letter-spacing: -0.5px;
 }
 
 .why-love-title .brand-gig {
-  color: #0F2C59;
+  color: #0033DB;
 }
 
 .why-love-title .brand-dial {
-  color: #FF7A00;
+  color: #98FF18;
 }
 
 .why-love-grid {
@@ -676,13 +680,13 @@
   text-align: left;
   transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   box-sizing: border-box;
-  box-shadow: 0 4px 12px rgba(15, 44, 89, 0.02);
+  box-shadow: 0 4px 12px rgba(0, 51, 219, 0.02);
 }
 
 .why-love-card:hover {
   transform: translateY(-3px);
   border-color: #e2e8f0;
-  box-shadow: 0 10px 24px rgba(15, 44, 89, 0.06);
+  box-shadow: 0 10px 24px rgba(0, 51, 219, 0.06);
 }
 
 .why-love-icon-wrapper {
@@ -757,7 +761,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 14.5px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   margin: 0;
   line-height: 1.2;
 }
@@ -819,7 +823,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 28px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   margin-bottom: 24px;
   text-align: center;
   letter-spacing: -0.5px;
@@ -880,7 +884,7 @@
 .how-card:hover {
   transform: translateY(-4px);
   border-color: #e2e8f0;
-  box-shadow: 0 10px 20px -4px rgba(15, 44, 89, 0.05);
+  box-shadow: 0 10px 20px -4px rgba(0, 51, 219, 0.05);
 }
 
 .how-number {
@@ -916,7 +920,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 14px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   margin: 0 0 6px 0;
   line-height: 1.2;
 }
@@ -1014,7 +1018,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  box-shadow: 0 8px 20px rgba(15, 44, 89, 0.06);
+  box-shadow: 0 8px 20px rgba(0, 51, 219, 0.06);
   position: relative;
 }
 
@@ -1027,8 +1031,8 @@
   width: 12px;
   height: 12px;
   background-color: #ffffff;
-  border-right: 1px solid rgba(15, 44, 89, 0.02);
-  border-top: 1px solid rgba(15, 44, 89, 0.02);
+  border-right: 1px solid rgba(0, 51, 219, 0.02);
+  border-top: 1px solid rgba(0, 51, 219, 0.02);
 }
 
 .graphic-icon-bg {
@@ -1078,7 +1082,7 @@
 .banner-model-image {
   height: 262px;
   object-fit: contain;
-  filter: drop-shadow(0 10px 15px rgba(15, 44, 89, 0.1));
+  filter: drop-shadow(0 10px 15px rgba(0, 51, 219, 0.1));
 }
 
 .banner-middle-content {
@@ -1092,18 +1096,18 @@
   font-family: 'Outfit', sans-serif;
   font-size: 30px;
   font-weight: 800;
-  color: #0F2C59;
+  color: #0033DB;
   line-height: 1.15;
   margin: 0 0 12px 0;
   letter-spacing: -0.5px;
 }
 
 .banner-title .brand-gig {
-  color: #0F2C59;
+  color: #0033DB;
 }
 
 .banner-title .brand-dial {
-  color: #FF7A00;
+  color: #98FF18;
 }
 
 .banner-checklist {
@@ -1144,7 +1148,7 @@
   border-radius: 16px;
   padding: 16px 20px;
   width: 270px;
-  box-shadow: 0 10px 30px rgba(15, 44, 89, 0.04);
+  box-shadow: 0 10px 30px rgba(0, 51, 219, 0.04);
   text-align: center;
   z-index: 2;
   box-sizing: border-box;
@@ -1154,7 +1158,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 13px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   display: block;
   margin-bottom: 4px;
 }
@@ -1170,7 +1174,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 24px;
   font-weight: 700;
-  color: #FF7A00;
+  color: #98FF18;
   line-height: 1;
 }
 
@@ -1178,7 +1182,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 42px;
   font-weight: 700;
-  color: #FF7A00;
+  color: #98FF18;
   line-height: 1;
 }
 
@@ -1200,7 +1204,7 @@
 
 .pricing-button {
   width: 100%;
-  background-color: #FF7A00;
+  background-color: #98FF18;
   color: #ffffff;
   border: none;
   border-radius: 8px;
@@ -1214,9 +1218,9 @@
 }
 
 .pricing-button:hover {
-  background-color: #e06c00;
+  background-color: #8be815;
   transform: translateY(-0.5px);
-  box-shadow: 0 4px 12px rgba(255, 122, 0, 0.2);
+  box-shadow: 0 4px 12px rgba(152, 255, 24, 0.2);
 }
 
 .pricing-footer {
@@ -1319,7 +1323,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 28px;
   font-weight: 800;
-  color: #0F2C59;
+  color: #0033DB;
   margin-bottom: 24px;
   text-align: center;
   letter-spacing: -0.5px;
@@ -1331,7 +1335,7 @@
   border: 1px solid #e2e8f0;
   border-radius: 16px;
   padding: 28px 32px 20px;
-  box-shadow: 0 10px 40px rgba(15, 44, 89, 0.03);
+  box-shadow: 0 10px 40px rgba(0, 51, 219, 0.03);
   max-width: 960px;
   margin: 0 auto;
   box-sizing: border-box;
@@ -1342,15 +1346,15 @@
   top: -14px;
   left: 50%;
   transform: translateX(-50%);
-  background-color: #FF7A00;
-  color: #ffffff;
+  background-color: #98FF18;
+  color: #0033DB;
   font-family: 'Outfit', sans-serif;
   font-size: 13px;
   font-weight: 800;
   padding: 5px 20px;
   border-radius: 20px;
   letter-spacing: 0.5px;
-  box-shadow: 0 4px 10px rgba(255, 122, 0, 0.2);
+  box-shadow: 0 4px 10px rgba(152, 255, 24, 0.2);
 }
 
 .pricing-card-content {
@@ -1396,7 +1400,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 18px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   margin: 0 0 6px 0;
 }
 
@@ -1409,7 +1413,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 22px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   line-height: 1;
 }
 
@@ -1417,7 +1421,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 38px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   line-height: 1;
 }
 
@@ -1490,7 +1494,7 @@
 }
 
 .get-started-btn {
-  background-color: #FF7A00;
+  background-color: #98FF18;
   color: #ffffff;
   border: none;
   border-radius: 8px;
@@ -1501,13 +1505,13 @@
   cursor: pointer;
   transition: all 0.2s ease;
   margin-bottom: 10px;
-  box-shadow: 0 4px 10px rgba(255, 122, 0, 0.1);
+  box-shadow: 0 4px 10px rgba(152, 255, 24, 0.1);
 }
 
 .get-started-btn:hover {
-  background-color: #e06c00;
+  background-color: #8be815;
   transform: translateY(-0.5px);
-  box-shadow: 0 4px 15px rgba(255, 122, 0, 0.2);
+  box-shadow: 0 4px 15px rgba(152, 255, 24, 0.2);
 }
 
 .footer-headline {
@@ -1602,7 +1606,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 36px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   text-align: center;
   margin: 0 0 40px 0;
   letter-spacing: -0.5px;
@@ -1629,18 +1633,18 @@
   padding: 20px 24px;
   cursor: pointer;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 4px 12px rgba(15, 44, 89, 0.02);
+  box-shadow: 0 4px 12px rgba(0, 51, 219, 0.02);
   display: flex;
   flex-direction: column;
 }
 
 .faq-card:hover {
-  border-color: #0F5FC2;
-  box-shadow: 0 8px 24px rgba(15, 95, 194, 0.08);
+  border-color: #0033DB;
+  box-shadow: 0 8px 24px rgba(0, 51, 219, 0.08);
 }
 
 .faq-card.active {
-  border-color: #0F5FC2;
+  border-color: #0033DB;
   background-color: #F8FAFC;
 }
 
@@ -1656,23 +1660,23 @@
   font-family: 'Outfit', sans-serif;
   font-size: 18px;
   font-weight: 600;
-  color: #0F2C59;
+  color: #0033DB;
   transition: color 0.2s ease;
 }
 
 .faq-card.active .faq-question-text {
-  color: #0F5FC2;
+  color: #0033DB;
 }
 
 .faq-arrow-icon {
   font-size: 12px;
-  color: #0F2C59;
+  color: #0033DB;
   transition: transform 0.3s ease, color 0.3s ease;
 }
 
 .faq-card.active .faq-arrow-icon {
   transform: rotate(180deg);
-  color: #0F5FC2;
+  color: #0033DB;
 }
 
 @keyframes fadeIn {
@@ -1858,9 +1862,9 @@
 }
 
 .btn-find-service {
-  background-color: #FF7A00;
+  background-color: #98FF18;
   color: #ffffff;
-  border: 2px solid #FF7A00;
+  border: 2px solid #98FF18;
   font-family: 'Outfit', sans-serif;
   font-size: 14px;
   font-weight: 600;
@@ -1871,8 +1875,8 @@
 }
 
 .btn-find-service:hover {
-  background-color: #e66d00;
-  border-color: #e66d00;
+  background-color: #8be815;
+  border-color: #8be815;
   transform: translateY(-2px);
 }
 
@@ -1928,21 +1932,11 @@
   align-items: center;
   gap: 8px;
 }
-
-.footer-logo-svg {
-  width: 22px;
-  height: 22px;
-}
-
-.logo-text {
-  font-family: 'Outfit', sans-serif;
-  font-size: 20px;
-  font-weight: 700;
-  color: #ffffff;
-}
-
-.logo-text-dial {
-  color: #ffffff;
+.footer-logo-img {
+  height: 38px;
+  width: auto;
+  display: block;
+  filter: brightness(0) invert(1);
 }
 
 .footer-desc {
@@ -1972,7 +1966,7 @@
 }
 
 .social-icon:hover {
-  background-color: #FF7A00;
+  background-color: #98FF18;
   transform: translateY(-3px);
 }
 
@@ -2178,7 +2172,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 28px;
   font-weight: 700;
-  color: #0F2C59;
+  color: #0033DB;
   margin: 0 0 24px 0;
   letter-spacing: -0.5px;
 }
@@ -2196,7 +2190,7 @@
   border-radius: 12px;
   padding: 24px 20px;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 4px 12px rgba(15, 44, 89, 0.02);
+  box-shadow: 0 4px 12px rgba(0, 51, 219, 0.02);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -2205,8 +2199,8 @@
 
 .why-choose-card:hover {
   transform: translateY(-4px);
-  border-color: #0F5FC2;
-  box-shadow: 0 12px 30px rgba(15, 95, 194, 0.08);
+  border-color: #0033DB;
+  box-shadow: 0 12px 30px rgba(0, 51, 219, 0.08);
 }
 
 .why-choose-icon-wrapper {
@@ -2232,7 +2226,7 @@
   font-family: 'Outfit', sans-serif;
   font-size: 16px;
   font-weight: 600;
-  color: #0F2C59;
+  color: #0033DB;
   margin: 0 0 8px 0;
 }
 
@@ -2276,3 +2270,94 @@
 
 
 
+
+
+/* ==========================================
+   COLOR COMBINATION OVERRIDES FOR BRAND LENDING PAGE
+   ========================================== */
+.search-button {
+  background-color: #0033DB !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(0, 51, 219, 0.15) !important;
+}
+.search-button:hover {
+  background-color: #0027a8 !important;
+  box-shadow: 0 6px 16px rgba(0, 51, 219, 0.25) !important;
+}
+
+/* CTA Card Find a Professional (Primary Blue) */
+.cta-card-orange {
+  background-color: #0033DB !important;
+  box-shadow: 0 10px 20px rgba(0, 51, 219, 0.15) !important;
+}
+.cta-card-orange:hover {
+  background-color: #0027a8 !important;
+  box-shadow: 0 14px 28px rgba(0, 51, 219, 0.25) !important;
+}
+.cta-card-orange .cta-card-title {
+  color: #ffffff !important;
+}
+.cta-card-orange .cta-card-subtitle {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* CTA Card Join as a Professional (Secondary Outline Blue) */
+.cta-card-blue {
+  background-color: transparent !important;
+  border: 2px solid #0033DB !important;
+  box-shadow: none !important;
+}
+.cta-card-blue:hover {
+  background-color: rgba(0, 51, 219, 0.05) !important;
+  box-shadow: 0 4px 12px rgba(0, 51, 219, 0.05) !important;
+}
+.cta-card-blue .cta-card-title {
+  color: #0033DB !important;
+}
+.cta-card-blue .cta-card-subtitle {
+  color: rgba(0, 51, 219, 0.8) !important;
+}
+
+.get-started-btn {
+  background-color: #0033DB !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 10px rgba(0, 51, 219, 0.15) !important;
+}
+.get-started-btn:hover {
+  background-color: #0027a8 !important;
+  box-shadow: 0 4px 15px rgba(0, 51, 219, 0.25) !important;
+}
+
+.pricing-button {
+  background-color: #0033DB !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 10px rgba(0, 51, 219, 0.1) !important;
+}
+.pricing-button:hover {
+  background-color: #0027a8 !important;
+  box-shadow: 0 4px 12px rgba(0, 51, 219, 0.2) !important;
+}
+
+.btn-find-service {
+  background-color: #0033DB !important;
+  color: #ffffff !important;
+  border-color: #0033DB !important;
+}
+.btn-find-service:hover {
+  background-color: #0027a8 !important;
+  border-color: #0027a8 !important;
+}
+
+.why-love-card .rupee-checkmark-badge {
+  background-color: #98FF18 !important;
+  color: #0033DB !important;
+}
+
+/* Global Brand Text Colors */
+.brand-gig {
+  color: #0033DB !important;
+}
+
+.brand-dial {
+  color: #98FF18 !important;
+}
